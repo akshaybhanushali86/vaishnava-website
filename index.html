@@ -1,88 +1,338 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f0e5">
   <meta name="description" content="Vaishnava — Rooted in Tradition. Traditional Bilona Cow Ghee.">
+
   <title>Vaishnava | Rooted in Tradition</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
+
+  <!-- HEADER -->
   <header class="site-header">
     <a class="brand" href="#home" aria-label="Vaishnava home">
       <span class="brand-mark">V</span>
-      <span><strong>VAISHNAVA</strong><small>ROOTED IN TRADITION</small></span>
+      <span>
+        <strong>VAISHNAVA</strong>
+        <small>ROOTED IN TRADITION</small>
+      </span>
     </a>
-    <nav><a href="#story">Our Story</a><a href="#process">The Bilona Way</a><a href="#product">Our Ghee</a></nav>
+
+    <nav>
+      <a href="#story">Our Story</a>
+      <a href="#process">The Bilona Way</a>
+      <a href="#product">Our Ghee</a>
+    </nav>
+
     <a class="header-cta" href="#order">Enquire</a>
   </header>
 
   <main>
+
+    <!-- HERO -->
     <section class="hero" id="home">
-      <video class="hero-video" autoplay muted loop playsinline poster="assets/countryside-poster.jpg">
-        <source src="assets/countryside.mp4" type="video/mp4">
-      </video>
+
+      <img
+        class="hero-video"
+        src="images/countryside.jpg"
+        alt="Traditional Indian countryside and native cows"
+        fetchpriority="high"
+      >
+
       <div class="hero-shade"></div>
+
       <div class="hero-content reveal">
         <p class="eyebrow">A taste of timeless tradition</p>
-        <h1>Rooted in tradition.<br><em>Made with devotion.</em></h1>
-        <p>Discover the warmth of traditional Bilona cow ghee, crafted with care and inspired by the rhythms of village life.</p>
-        <a class="button button-light" href="#story">Discover our story <span>↓</span></a>
+
+        <h1>
+          Rooted in tradition.<br>
+          <em>Made with devotion.</em>
+        </h1>
+
+        <p>
+          Discover the warmth of traditional Bilona cow ghee,
+          crafted with care and inspired by the rhythms of village life.
+        </p>
+
+        <a class="button button-light" href="#story">
+          Discover our story <span>↓</span>
+        </a>
       </div>
-      <div class="hero-bottom"><span>TRADITION, IN EVERY DROP</span><span>SCROLL TO EXPLORE ↓</span></div>
+
+      <div class="hero-bottom">
+        <span>TRADITION, IN EVERY DROP</span>
+        <span>SCROLL TO EXPLORE ↓</span>
+      </div>
+
     </section>
 
+
+    <!-- BRAND STORY -->
     <section class="intro section-pad" id="story">
+
       <p class="eyebrow reveal">The Vaishnava philosophy</p>
-      <h2 class="reveal">Some things are worth<br><em>taking the traditional way.</em></h2>
-      <p class="intro-copy reveal">From the care given to native cows to the patience of the Bilona process, our story celebrates a slower, more thoughtful way of making ghee.</p>
+
+      <h2 class="reveal">
+        Some things are worth<br>
+        <em>taking the traditional way.</em>
+      </h2>
+
+      <p class="intro-copy reveal">
+        From the care given to native cows to the patience of the
+        Bilona process, our story celebrates a slower, more thoughtful
+        way of making ghee.
+      </p>
+
+      <div class="story-image reveal">
+        <img
+          src="images/countryside.jpg"
+          alt="The countryside that inspires Vaishnava"
+          loading="lazy"
+        >
+      </div>
+
     </section>
 
+
+    <!-- BILONA PROCESS -->
     <section class="process" id="process">
+
       <div class="process-heading section-pad">
         <p class="eyebrow reveal">The making of goodness</p>
-        <h2 class="reveal">From milk to <em>gold.</em></h2>
+
+        <h2 class="reveal">
+          From milk to <em>gold.</em>
+        </h2>
       </div>
+
+
+      <!-- STEP 1 -->
       <article class="process-step">
-        <div class="step-media"><video muted playsinline loop preload="metadata" poster="assets/churning-poster.jpg"><source src="assets/bilona-churning.mp4" type="video/mp4"></video></div>
-        <div class="step-copy reveal"><span>01 / THE BILONA PROCESS</span><h3>Churned with patience.</h3><p>A traditional rhythm, a thoughtful process, and respect for the craft.</p></div>
+
+        <div class="step-media">
+          <img
+            src="images/bilona-churing.jpg"
+            alt="Traditional Bilona churning process"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="step-copy reveal">
+          <span>01 / THE BILONA PROCESS</span>
+
+          <h3>Churned with patience.</h3>
+
+          <p>
+            A traditional rhythm, a thoughtful process,
+            and respect for the craft.
+          </p>
+        </div>
+
       </article>
+
+
+      <!-- STEP 2 -->
       <article class="process-step reverse">
-        <div class="step-media"><video muted playsinline loop preload="metadata" poster="assets/cooking-poster.jpg"><source src="assets/ghee-cooking.mp4" type="video/mp4"></video></div>
-        <div class="step-copy reveal"><span>02 / SLOW COOKED</span><h3>Gently transformed.</h3><p>Butter is slowly cooked until it becomes clear, golden ghee.</p></div>
+
+        <div class="step-media">
+          <img
+            src="images/butter-separation.jpg"
+            alt="Fresh butter separated during the traditional process"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="step-copy reveal">
+          <span>02 / BUTTER SEPARATION</span>
+
+          <h3>Where butter takes shape.</h3>
+
+          <p>
+            The careful separation of butter is an important
+            part of the traditional Bilona method.
+          </p>
+        </div>
+
       </article>
+
+
+      <!-- STEP 3 -->
       <article class="process-step">
-        <div class="step-media"><video muted playsinline loop preload="metadata" poster="assets/pouring-poster.jpg"><source src="assets/ghee-pouring.mp4" type="video/mp4"></video></div>
-        <div class="step-copy reveal"><span>03 / THE GOLDEN POUR</span><h3>A golden finish.</h3><p>Carefully prepared and poured, ready to become part of your everyday rituals.</p></div>
+
+        <div class="step-media">
+          <img
+            src="images/butter-washing.jpg"
+            alt="Traditional washing of freshly collected butter"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="step-copy reveal">
+          <span>03 / THE TRADITIONAL CARE</span>
+
+          <h3>Washed with care.</h3>
+
+          <p>
+            A careful traditional process that prepares
+            the butter for its transformation.
+          </p>
+        </div>
+
       </article>
+
+
+      <!-- STEP 4 -->
+      <article class="process-step reverse">
+
+        <div class="step-media">
+          <img
+            src="images/traditional-cooking.jpg"
+            alt="Butter being slowly cooked in a traditional vessel"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="step-copy reveal">
+          <span>04 / SLOW COOKED</span>
+
+          <h3>Gently transformed.</h3>
+
+          <p>
+            Butter is slowly cooked until it becomes
+            clear, aromatic and golden.
+          </p>
+        </div>
+
+      </article>
+
+
+      <!-- STEP 5 -->
+      <article class="process-step">
+
+        <div class="step-media">
+          <img
+            src="images/golden-ghee.jpg"
+            alt="Fresh golden Bilona ghee being poured"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="step-copy reveal">
+          <span>05 / THE GOLDEN POUR</span>
+
+          <h3>A golden finish.</h3>
+
+          <p>
+            Carefully prepared and poured, ready to become
+            part of your everyday rituals.
+          </p>
+        </div>
+
+      </article>
+
     </section>
 
+
+    <!-- PRODUCT -->
     <section class="product section-pad" id="product">
+
       <div class="product-copy reveal">
+
         <p class="eyebrow">Our signature offering</p>
-        <h2>Traditional<br><em>Bilona Cow Ghee</em></h2>
-        <p>Made from fresh milk of native village cows. A traditional choice for everyday meals, festive cooking and family rituals.</p>
-        <ul><li>Traditional Bilona method</li><li>Made with care</li><li>1 Litre · 910 g</li></ul>
-        <a class="button button-dark" href="#order">Enquire on WhatsApp <span>↗</span></a>
+
+        <h2>
+          Traditional<br>
+          <em>Bilona Cow Ghee</em>
+        </h2>
+
+        <p>
+          Made from fresh milk of native village cows.
+          A traditional choice for everyday meals,
+          festive cooking and family rituals.
+        </p>
+
+        <ul>
+          <li>Traditional Bilona method</li>
+          <li>Made with care</li>
+          <li>1 Litre · 910 g</li>
+        </ul>
+
+        <a class="button button-dark" href="#order">
+          Enquire on WhatsApp <span>↗</span>
+        </a>
+
       </div>
+
       <div class="product-image reveal">
-        <img src="assets/vaishnava-jar.jpg" alt="Vaishnava Traditional Bilona Cow Ghee jar">
-        <span class="image-caption">VAISHNAVA · ROOTED IN TRADITION</span>
+
+        <img
+          src="images/golden-ghee.jpg"
+          alt="Traditional golden Bilona cow ghee"
+          loading="lazy"
+        >
+
+        <span class="image-caption">
+          VAISHNAVA · ROOTED IN TRADITION
+        </span>
+
       </div>
+
     </section>
 
+
+    <!-- CLOSING / ORDER -->
     <section class="closing section-pad" id="order">
+
       <p class="eyebrow reveal">Bring tradition home</p>
-      <h2 class="reveal">A little golden goodness<br><em>for your everyday.</em></h2>
-      <a class="button button-light reveal" href="https://wa.me/?text=Hello%20Vaishnava%2C%20I%20would%20like%20to%20know%20more%20about%20your%20Bilona%20Cow%20Ghee.">Enquire about Vaishnava <span>↗</span></a>
+
+      <h2 class="reveal">
+        A little golden goodness<br>
+        <em>for your everyday.</em>
+      </h2>
+
+      <a
+        class="button button-light reveal"
+        href="https://wa.me/?text=Hello%20Vaishnava%2C%20I%20would%20like%20to%20know%20more%20about%20your%20Bilona%20Cow%20Ghee."
+      >
+        Enquire about Vaishnava <span>↗</span>
+      </a>
+
     </section>
+
   </main>
 
-  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">V</span><span><strong>VAISHNAVA</strong><small>ROOTED IN TRADITION</small></span></a><span>© <span id="year"></span> Vaishnava. All rights reserved.</span></footer>
+
+  <!-- FOOTER -->
+  <footer>
+
+    <a class="brand footer-brand" href="#home">
+      <span class="brand-mark">V</span>
+
+      <span>
+        <strong>VAISHNAVA</strong>
+        <small>ROOTED IN TRADITION</small>
+      </span>
+    </a>
+
+    <span>
+      © <span id="year"></span> Vaishnava. All rights reserved.
+    </span>
+
+  </footer>
+
+
   <script src="script.js"></script>
+
 </body>
 </html>
